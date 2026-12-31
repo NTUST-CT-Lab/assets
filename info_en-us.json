@@ -255,90 +255,35 @@
         "members": [
             {
                 "bio": "",
-                "email": "murry901028@gmail.com",
-                "email_edu": "M11306018@mail.ntust.edu.tw",
-                "image": "/assets/images/1dfc06983b7bba912fd102c2badf9f6d.jpeg",
-                "name": "黃春穆",
-                "research": "1.乳酸乙酯動力學模型建立<br />2.旋轉填充床產乳酸乙酯之反應蒸餾",
-                "titles": [
-                    "M2"
-                ]
-            },
-            {
-                "bio": "",
-                "email": "a37939922@gmail.com",
-                "email_edu": "M11306114@mail.ntust.edu.tw",
-                "image": "/assets/images/eb9349b693bea4715ed9e4574431890e.jpeg",
-                "name": "周國鼎",
-                "research": "旋轉填充床吸收碳捕捉技術與質傳性能分析",
-                "titles": [
-                    "M2"
-                ]
-            },
-            {
-                "bio": "",
-                "email": "chris901114@gmail.com",
-                "email_edu": "M11306003@mail.ntust.edu.tw",
-                "image": "/assets/images/e8ed04c12674693952c107c5daf007bb.jpg",
-                "name": "蕭于紘",
-                "research": "鑑定NaOAc於H2O-ACN混合溶劑之晶型，探討不同溶劑組成比例、系統溫度等變因對NaOAc晶型的影響",
-                "titles": [
-                    "M2"
-                ]
-            },
-            {
-                "bio": "",
-                "email": "joesephm49@gmail.com",
-                "email_edu": "M11306804@mail.ntust.edu.tw",
-                "image": "/assets/images/6759a00dce36f47955202537ef57045e.jpeg",
-                "name": "沈謀雄",
-                "research": "Effects of Viscosity on Mass Transfer Coefficient in a Rotating Packed Bed",
-                "titles": [
-                    "M2"
-                ]
-            },
-            {
-                "bio": "",
-                "email": "ascz0961184828@gmail.com",
-                "email_edu": "M11306041@mail.ntust.edu.tw",
-                "image": "/assets/images/062705272e19e365ee400ffa8b314c2e.png",
-                "name": "林柏陞",
-                "research": "強鹼溶液於超重力旋轉床進行碳捕捉之模擬",
-                "titles": [
-                    "M2"
-                ]
-            },
-            {
-                "bio": "",
                 "email": "kelly98099@gmail.com",
                 "email_edu": "M11406160@mail.ntust.edu.tw",
                 "image": "/assets/images/6b9745b80e0a70f7300e51940ec34d59.jpeg",
-                "name": "黃凱稘",
-                "research": "",
+                "name": "HUANG, KAI-CHI",
+                "research": "Turndown Operation, Mass Transfer and Process Performance of Rotating Packed Beds under Different Mass Transfer Control Regimes",
                 "titles": [
-                    "M1"
+                    "M2"
                 ]
             },
             {
                 "bio": "",
-                "email": "mirojing22@gmail.com",
+                "email": "m114roujing@gmail.com",
                 "email_edu": "M11406121@mail.ntust.edu.tw",
                 "image": "/assets/images/4eaef7478509a35cad9c5bcf94cf743e.jpeg",
-                "name": "李柔靚",
-                "research": "MEA 溶劑的再生",
+                "name": "LEE, ROU-JING",
+                "research": "Modeling analysis and design methodology development for CO₂ solvent regeneration in rotating packed beds",
                 "titles": [
-                    "M1"
+                    "M2"
                 ]
             },
             {
                 "bio": "",
                 "email": "chih.yi.0918@gmail.com",
-                "email_edu": "B11006117@mail.ntust.edu.tw",
+                "email_edu": "M11406117@mail.ntust.edu.tw",
                 "image": "/assets/images/3dbe79e6dfabb25e46ba2d0fb130cf4b.jpg",
-                "name": "林芷誼",
-                "research": "相平衡不確定性對蒸餾製程的影響",
+                "name": "LIN, CHIH-YI",
+                "research": "Modeling of CO2 Chemical Absorption Under High-Gravity Fields",
                 "titles": [
-                    "M1"
+                    "M2"
                 ]
             },
             {
@@ -346,18 +291,40 @@
                 "email": "huangsiaoyuan@gmail.com",
                 "email_edu": "M11406009@mail.ntust.edu.tw",
                 "image": "/assets/images/80fa93e8de245c5d218615f88c9f5155.jpg",
-                "name": "黃筱媛",
-                "research": "",
+                "name": "HUANG, SIAO YUAN",
+                "research": "旋轉填充床體積質傳係數經驗式之更新與建立",
                 "titles": [
-                    "M1"
+                    "M2"
                 ]
             },
             {
                 "bio": "",
-                "email": "M11453030@gmail.com",
-                "email_edu": "M11453030@mail.ntust.edu.tw",
+                "email": "b11006020@gmail.com",
+                "email_edu": "m11453030@mail.ntust.edu.tw",
                 "image": "/assets/images/4a358e59470d0945d583f6e0982fe80c.jpg",
-                "name": "何岳樺",
+                "name": "HE, YUE-HUA",
+                "research": "Mass transfer-reaction interactions and bicarbonate valorization in CO2 Absorption by dilute alkaline solutions under high-gravity conditions",
+                "titles": [
+                    "M2"
+                ]
+            },
+            {
+                "bio": "",
+                "email": "kevinchen930121@gmail.com",
+                "email_edu": "M11506010@mail.ntust.edu.tw",
+                "image": "",
+                "name": "CHEN,YUAN-HAO",
+                "research": "以超重力系統再生CO2吸收液",
+                "titles": [
+                    "M1"
+                ]
+            },
+            {
+                "bio": "",
+                "email": "jasmine60521@gmail.com",
+                "email_edu": "M11506022@mail.ntust.edu.tw",
+                "image": "",
+                "name": "KUO, PIN-JIA",
                 "research": "",
                 "titles": [
                     "M1"
@@ -365,13 +332,13 @@
             },
             {
                 "bio": "",
-                "email": "chenllov@gmail.com",
-                "email_edu": "B11106117@mail.ntust.edu.tw",
-                "image": "/assets/images/2d20c9f689a80314274c9629eddf912d.jpg",
-                "name": "陳柏宇",
+                "email": "gzh0030@gmail.com",
+                "email_edu": "M11406042@mail.ntust.edu.tw",
+                "image": "",
+                "name": "WANG,TZU-HUA",
                 "research": "",
                 "titles": [
-                    "Undergraduate"
+                    "M1"
                 ]
             },
             {
@@ -394,6 +361,72 @@
                 "research": "",
                 "titles": [
                     "Undergraduate"
+                ]
+            },
+            {
+                "bio": "",
+                "email": "murry901028@gmail.com",
+                "email_edu": "M11306018@mail.ntust.edu.tw",
+                "image": "/assets/images/1dfc06983b7bba912fd102c2badf9f6d.jpeg",
+                "name": "黃春穆",
+                "research": "1.乳酸乙酯動力學模型建立<br />2.旋轉填充床產乳酸乙酯之反應蒸餾",
+                "titles": [
+                    "Graduated"
+                ]
+            },
+            {
+                "bio": "",
+                "email": "a37939922@gmail.com",
+                "email_edu": "M11306114@mail.ntust.edu.tw",
+                "image": "/assets/images/eb9349b693bea4715ed9e4574431890e.jpeg",
+                "name": "周國鼎",
+                "research": "旋轉填充床吸收碳捕捉技術與質傳性能分析",
+                "titles": [
+                    "Graduated"
+                ]
+            },
+            {
+                "bio": "",
+                "email": "chris901114@gmail.com",
+                "email_edu": "M11306003@mail.ntust.edu.tw",
+                "image": "/assets/images/e8ed04c12674693952c107c5daf007bb.jpg",
+                "name": "蕭于紘",
+                "research": "鑑定NaOAc於H2O-ACN混合溶劑之晶型，探討不同溶劑組成比例、系統溫度等變因對NaOAc晶型的影響",
+                "titles": [
+                    "Graduated"
+                ]
+            },
+            {
+                "bio": "",
+                "email": "joesephm49@gmail.com",
+                "email_edu": "M11306804@mail.ntust.edu.tw",
+                "image": "/assets/images/6759a00dce36f47955202537ef57045e.jpeg",
+                "name": "沈謀雄",
+                "research": "Effects of Viscosity on Mass Transfer Coefficient in a Rotating Packed Bed",
+                "titles": [
+                    "Graduated"
+                ]
+            },
+            {
+                "bio": "",
+                "email": "ascz0961184828@gmail.com",
+                "email_edu": "M11306041@mail.ntust.edu.tw",
+                "image": "/assets/images/062705272e19e365ee400ffa8b314c2e.png",
+                "name": "林柏陞",
+                "research": "強鹼溶液於超重力旋轉床進行碳捕捉之模擬",
+                "titles": [
+                    "Graduated"
+                ]
+            },
+            {
+                "bio": "",
+                "email": "chenllov@gmail.com",
+                "email_edu": "B11106117@mail.ntust.edu.tw",
+                "image": "/assets/images/2d20c9f689a80314274c9629eddf912d.jpg",
+                "name": "陳柏宇",
+                "research": "",
+                "titles": [
+                    "Graduated"
                 ]
             },
             {
